@@ -166,6 +166,103 @@ html.pwa body{padding-bottom:calc(64px + env(safe-area-inset-bottom))!important}
 
   <!-- 새 브리핑은 이 줄 바로 아래에 추가 (최신순) -->
 
+  <article class="day weekly" id="20261212-weekly">
+    <div class="dmeta"><span class="date">2026.12.12</span><span class="kind">주간 종합</span></div>
+    <div class="dtitle">토큰은 싸지고 사용량은 늘었다. 그 비용을 누가 떠안는지가 갈리기 시작했다</div>
+    <p class="dlede"><b>한 줄:</b> 12/06~12/12 브리핑(6일·15건)을 태그별로 묶으면 <b>토큰 경제(단가×사용량)</b>, <b>시장구조 규제·집행</b>, <b>AI발 사이버보안 수요</b>가 각각 3건 이상이다. 인박스에는 이번 주 새 항목이 없었다.</p>
+    <div class="dbody">
+
+      <div class="it">
+        <div class="ih"><span class="src">AI플랫폼 · compute수급</span><span class="t">토큰 경제: 단가 하락을 사용량이 얼마나 이기나</span><span class="lv must">노트 후보</span></div>
+        <ul>
+          <li>반복: 1년 새 독점 모델 단가 +77.4%, 전체 −45.9%(12/07) → Anthropic 단가 $0.90→$0.50, 3분기에는 사용량 증가가 가격 인하를 약 10:1로 이김(12/09) → 같은 현금이라도 gross/net 인식에 따라 매출이 2~10배 차이(12/10) → 에이전트 토큰 단가 YTD 약 90% 하락, 입력의 93%가 캐시(12/12).</li>
+          <li>충돌: a16z·Chamath는 Jevons식 수요 확대로 읽는다. 반면 OpenAI 연환산 ~$50B 정체 보도(12/06)가 있었고, Adobe는 AI 기능 비용을 무료로 떠안아 구독 COGS가 +30% 늘었다(12/12).</li>
+        </ul>
+        <div class="tags"><span>AI플랫폼</span><span>compute수급</span></div>
+      </div>
+
+      <div class="it">
+        <div class="ih"><span class="src">시장구조</span><span class="t">규제는 풀고 게이트키퍼 책임은 조인다</span><span class="lv must">노트 후보</span></div>
+        <ul>
+          <li>반복: 23/5 거래 개시, NVIDIA 10-Q 지연(12/08) → 펌프앤덤프 IPO를 못 거른 Nasdaq에 벌금 $8M(12/09) → Freedom Holding 'IOU 주식' 제소(12/10) → SEC 오프채널 세이프하버 제안, NVIDIA 10-Q 제출(수치 변동 없음)(12/12).</li>
+          <li>충돌: 기록 규제는 완화하면서 거래소·브로커 책임은 강화하는 방향이 섞여 있다. 출처가 대부분 Levine 한 명이다.</li>
+        </ul>
+        <div class="tags"><span>시장구조</span></div>
+      </div>
+
+      <div class="it">
+        <div class="ih"><span class="src">사이버보안</span><span class="t">AI가 만든 암호 위협이 보안 수요로</span><span class="lv must">노트 후보</span></div>
+        <ul>
+          <li>반복: 양자내성암호 전환 촉구에 Rubrik +16%(12/06) → Cloudflare PQC 시한 2029→2027년, BTC −13%(12/07) → CVE 등록 9월까지 72,812건, 2025년 전체보다 ~51% 많음(12/08).</li>
+          <li>충돌: 수요 촉매라는 해석만 있고, 보안 예산이 실제로 늘었다는 데이터는 아직 없다.</li>
+        </ul>
+        <div class="tags"><span>사이버보안</span></div>
+      </div>
+
+      <div class="cross"><b>노트 후보 → 파일:</b> ① 토큰 경제 → <code>research/ai-platform.html</code>(12/05 '가치 귀속' 후보와 합쳐서) ② 시장구조 → 맞는 파일이 없어 인박스 유지 ③ PQC·취약점 → <code>research/security.html</code>. 노트는 아직 만들지 않았다.</div>
+    </div>
+  </article>
+
+  <article class="day" id="20261212">
+    <div class="dmeta"><span class="date">2026.12.12</span><span class="kind">일일</span></div>
+    <div class="dtitle">밀도는 올라도 원가는 안 내려가고, 성장 대신 AI 비용만 늘었다: 칩 공정과 소프트웨어가 같은 벽 앞에 섰다</div>
+    <p class="dlede"><b>한 줄:</b> VLSI 2026에서 세 파운드리가 후면 전력 반 노드를 내놨다. 1000단급 NAND는 비트당 원가가 오히려 악화된다는 평가가 나왔다. Adobe는 FY27 ARR 성장을 3%로 가이드했다.</p>
+    <div class="dbody">
+
+      <div class="it">
+        <div class="ih"><span class="src">SemiAnalysis</span><a class="t" href="https://newsletter.semianalysis.com/p/vlsi2026">TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More</a><span class="lv must">원문 추천</span></div>
+        <ul>
+          <li>TSMC A16(4Q26 양산)은 직접 후면 접촉으로 N2P 대비 같은 전압 주파수 8~10%↑, 같은 속도 전력 20%↓. Intel 18A-P는 18A 대비 같은 전력 성능 9% 이상↑. Samsung SF2P는 전면 전력을 유지했다.</li>
+          <li>Kioxia·Samsung의 멀티본딩 1000단급 NAND는 셀 웨이퍼 중복과 반복 에지 트림 때문에 비트당 원가가 나빠진다. 당분간은 워드라인 피치 축소(덱당 층수 25~36%↑)가 현실적인 수단이라고 봤다.</li>
+        </ul>
+        <div class="tags"><span>반도체경쟁</span><span>메모리</span></div>
+      </div>
+
+      <div class="it">
+        <div class="ih"><span class="src">Speedwell Research</span><a class="t" href="https://www.speedwellmemos.com/p/adobe-4q26-business-update">Adobe 4Q26 Business Update</a><span class="lv must">원문 추천</span></div>
+        <ul>
+          <li>(유료 잘림) Semrush를 빼면 ARR 성장은 +7.6%로 12분기 연속 둔화다. FY27 ARR 가이드는 +3%이고 공시는 연 1회로 바뀐다. 구독 COGS는 +30%로 구독 매출 +11%를 크게 앞섰다.</li>
+          <li>FY27 매출 가이드 $28bn은 53주차(~$520mn)를 빼면 약 3.2% 성장이다. <span class="web">[웹: stockanalysis.com, 2026-12] 가이드 $27.90~28.10B은 컨센서스 $29.05B 하회</span></li>
+        </ul>
+        <div class="tags"><span>AI플랫폼</span></div>
+      </div>
+
+      <div class="it">
+        <div class="ih"><span class="src">a16z</span><a class="t" href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache">Charts of the Week: Agents Pay In Cache</a><span class="lv">요약</span></div>
+        <ul>
+          <li>OpenRouter 기준 에이전트가 토큰의 ~79%(생성 건수는 21%)를 쓰고 입력의 93%를 캐시에서 읽는다. 그 결과 에이전트 토큰 단가가 YTD 약 90% 떨어졌다.</li>
+        </ul>
+        <div class="tags"><span>compute수급</span><span>메모리</span><span>AI플랫폼</span></div>
+      </div>
+
+      <div class="it">
+        <div class="ih"><span class="src">Matt Levine — Money Stuff</span><a class="t" href="https://www.bloomberg.com/opinion/newsletters/2026-12-10/you-can-text-about-work-now">Money Stuff: You Can Text About Work Now</a><span class="lv">요약</span></div>
+        <ul>
+          <li>NVIDIA가 늦어진 10-Q를 냈고 재무 수치는 바뀌지 않았다. 대신 리스크 문구가 늘었고 Huang은 미확정 지분 약 $189M을 잃었다. Tether 초과자본은 $8B에서 '$6B 이상'으로 줄었고, SEC는 오프채널 메시지 세이프하버를 제안했다.</li>
+        </ul>
+        <div class="tags"><span>시장구조</span><span>빅테크전략</span></div>
+      </div>
+
+      <div class="it">
+        <div class="ih"><span class="src">a16z</span><a class="t" href="https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial">Uncovering Hidden Giants in the Industrial Stack</a><span class="lv">요약</span></div>
+        <ul>
+          <li>연속공정 소프트웨어는 Emerson(AspenTech), ABB(DCS), Schneider/AVEVA(PI System, 연 이탈 1.3%)가 장악했다. a16z는 여러 벤더를 아우르는 개방루프 'AI 운영자'에 기회가 있다고 본다.</li>
+        </ul>
+        <div class="tags"><span>로봇·자동화</span><span>AI플랫폼</span></div>
+      </div>
+
+      <div class="it">
+        <div class="ih"><span class="src">The Generalist</span><a class="t" href="https://www.generalist.com/p/generational-25-2026">The Next Generational Companies</a><span class="lv">요약</span></div>
+        <ul>
+          <li>(유료 잘림) 기업가치 $5B 이하 25곳 중 60%가 AI 인프라(칩·전력·데이터·보안), 40%가 하드테크다. 순수 소비자 앱은 0곳이고, 발표된 조달액은 $15.1B이다.</li>
+        </ul>
+        <div class="tags"><span>AI capex</span></div>
+      </div>
+
+      <div class="cross"><b>크로스 테마:</b> 에이전트 토큰은 캐시(메모리) 덕에 싸지는데, 그 AI 기능을 무료로 붙인 Adobe는 마진과 가격결정력을 내주고 있다. 반도체도 SRAM·NAND 모두 밀도는 오르지만 원가는 따라 내려오지 않는다.</div>
+    </div>
+  </article>
+
   <article class="day" id="20261210">
     <div class="dmeta"><span class="date">2026.12.10</span><span class="kind">일일</span></div>
     <div class="dtitle">숫자가 실제로 무엇을 세고 있는지 의심해야 하는 날: AI 매출의 gross/net, '보유' 주식의 실재 여부, 음성 데이터 시간의 질</div>
