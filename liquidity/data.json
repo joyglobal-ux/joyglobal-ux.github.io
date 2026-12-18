@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:43:57+00:00",
+  "generatedAt": "2026-12-18T01:40:47+00:00",
   "indicators": [
     {
       "id": "net_liquidity",
@@ -23,13 +23,9 @@
           "url": "https://fred.stlouisfed.org/series/RRPONTSYD"
         }
       ],
-      "value": 5.875,
-      "asOf": "2026-12-09",
+      "value": 5.89,
+      "asOf": "2026-12-16",
       "history": [
-        {
-          "t": "2023-12-20",
-          "v": 6.213
-        },
         {
           "t": "2023-12-27",
           "v": 6.163
@@ -649,17 +645,21 @@
         {
           "t": "2026-12-09",
           "v": 5.875
+        },
+        {
+          "t": "2026-12-16",
+          "v": 5.89
         }
       ],
       "mom": {
         "phase": "중립",
         "tone": "neutral",
-        "d1": 0.101,
-        "dN": 0.018,
+        "d1": 0.015,
+        "dN": 0.026,
         "lookback": 13
       },
       "alert": null,
-      "momLine": "13주 Δ +0.02$T · 직전주 +0.10"
+      "momLine": "13주 Δ +0.03$T · 직전주 +0.01"
     },
     {
       "id": "m2_yoy",
@@ -834,8 +834,8 @@
       "decimals": 0,
       "source": "FRED · BAMLH0A0HYM2",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 391,
-      "asOf": "2026-12-15",
+      "value": 389,
+      "asOf": "2026-12-16",
       "history": [
         {
           "t": "2023-12-31",
@@ -1458,18 +1458,18 @@
           "v": 380
         },
         {
-          "t": "2026-12-15",
-          "v": 391
+          "t": "2026-12-16",
+          "v": 389
         }
       ],
       "mom": {
         "phase": "역풍",
         "tone": "neg",
-        "d1": 11,
-        "dN": 123,
+        "d1": 9,
+        "dN": 121,
         "lookback": 13
       },
-      "momLine": "13주 Δ +123bp · 직전주 +11"
+      "momLine": "13주 Δ +121bp · 직전주 +9"
     },
     {
       "id": "nfci",
@@ -2127,7 +2127,7 @@
     "bullets": [
       {
         "label": "Fed 순유동성",
-        "value": 5.875,
+        "value": 5.89,
         "unit": "$T",
         "phase": "중립",
         "tone": "neutral"
@@ -2141,7 +2141,7 @@
       },
       {
         "label": "하이일드 스프레드",
-        "value": 391,
+        "value": 389,
         "unit": "bp",
         "phase": "역풍",
         "tone": "neg"
