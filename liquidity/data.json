@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:40:47+00:00",
+  "generatedAt": "2026-12-22T03:27:29+00:00",
   "indicators": [
     {
       "id": "net_liquidity",
@@ -834,8 +834,8 @@
       "decimals": 0,
       "source": "FRED · BAMLH0A0HYM2",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 389,
-      "asOf": "2026-12-16",
+      "value": 365,
+      "asOf": "2026-12-18",
       "history": [
         {
           "t": "2023-12-31",
@@ -1458,18 +1458,18 @@
           "v": 380
         },
         {
-          "t": "2026-12-16",
-          "v": 389
+          "t": "2026-12-18",
+          "v": 365
         }
       ],
       "mom": {
         "phase": "역풍",
         "tone": "neg",
-        "d1": 9,
-        "dN": 121,
+        "d1": -15,
+        "dN": 97,
         "lookback": 13
       },
-      "momLine": "13주 Δ +121bp · 직전주 +9"
+      "momLine": "13주 Δ +97bp · 직전주 -15"
     },
     {
       "id": "nfci",
@@ -2141,7 +2141,7 @@
       },
       {
         "label": "하이일드 스프레드",
-        "value": 389,
+        "value": 365,
         "unit": "bp",
         "phase": "역풍",
         "tone": "neg"
